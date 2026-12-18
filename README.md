@@ -1,105 +1,111 @@
- 
-<p align="center">
-  <img src="./assets/github-banner.png" alt="Kyle Pabon - Aspiring Software Developer" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Kyle Pabon 👋</h1>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · kyle03-dot</sub></p>
+<h1>Kyle03</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>More to Learn.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<h3 align="center">Aspiring Software Developer | Computer Science Student</h3>
+<p><a href="https://github.com/kyle03-dot">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/309108168?u=896cf2002e8ade9c2d855f5ca6396afb6296bf31&amp;v=4" width="180" alt="Kyle03 GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<p align="center">
-  Building projects, learning new technologies, and improving my skills one line of code at a time.
-</p>
+<h2>What teams can evaluate quickly</h2>
 
-<p align="center">
-  <a href="https://github.com/kyle03-dot">
-    <img src="https://img.shields.io/badge/GitHub-kyle03--dot-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://github.com/kyle03-dot/KP.DEV">
-    <img src="https://img.shields.io/badge/Portfolio-KP.DEV-0078FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-</p>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · CSS · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>2 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>13 contributions · 2 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>More to Learn.</sub></p>
 
-## 👨‍💻 About Me
+<h2>Proof at a glance</h2>
 
-I'm a Computer Science student interested in software development, programming, and technology.
-
-- 🎓 Currently studying **Bachelor of Science in Computer Science**.
-- 💻 Interested in software and web development.
-- 🌱 Currently improving my programming and problem-solving skills.
-- 🔨 Learning by building personal and academic projects.
-- 🎯 Goal: Become a skilled and well-rounded software developer.
-
-## 🛠️ Technologies & Tools
-
-**Programming Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-</p>
-
-**Web Development**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</p>
-
-**Database, Frameworks & Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-</p>
-
-## 🚀 Featured Projects
-
-### 🌐 KP.DEV — Personal Developer Portfolio
-A personal portfolio website showcasing my background, skills, and development journey.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[View Repository](https://github.com/kyle03-dot/KP.DEV)
-
-### 🕷️ Spider-Man Gesture Control
-A Python project exploring hand gesture recognition and computer control using a camera.
-
-**Technologies:** Python, OpenCV, MediaPipe, PyAutoGUI
-
-*Repository coming soon.*
-
-## 📊 GitHub Statistics
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>13</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kyle03-dot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kyle03-dot&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kyle03-dot"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Kyle03 GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&repos=kyle03-dot%2Fkyle03-dot%2Ckyle03-dot%2FKP.DEV&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&repos=kyle03-dot%2Fkyle03-dot%2Ckyle03-dot%2FKP.DEV&v=recruiter-projects-1&mode=dark" width="100%" alt="Kyle03 selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/kyle03-dot/kyle03-dot">kyle03-dot</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/kyle03-dot/kyle03-dot">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/kyle03-dot/KP.DEV">KP.DEV</a></h3><p>Personal developer portfolio built with HTML, CSS, and JavaScript.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyle03-dot&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Kyle03 technology stack" />
+</picture>
 </p>
 
-## 🎯 Currently Working On
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>HTML</strong><br /><sub>45% of public code</sub></td>
+<td width="33%" align="center"><strong>CSS</strong><br /><sub>43% of public code</sub></td>
+<td width="33%" align="center"><strong>JavaScript</strong><br /><sub>12% of public code</sub></td>
+</tr>
+</table>
 
-- Improving my Python programming skills.
-- Learning Git and GitHub workflows.
-- Developing personal web projects.
-- Exploring computer vision and automation.
-- Building a stronger software development portfolio.
-
----
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <i>"Build. Learn. Innovate."</i>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=kyle03-dot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F309108168%3Fu%3D896cf2002e8ade9c2d855f5ca6396afb6296bf31%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Kyle03 contribution activity" />
+</picture>
 </p>
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/kyle03-dot">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Kyle03 · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kyle03-dot">GitSkins</a></sub></p>
