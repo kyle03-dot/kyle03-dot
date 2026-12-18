@@ -1,1 +1,60 @@
 
+name: Update Contribution Chart
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate contribution chart
+        uses: pipipi-dev/gcchart@v1
+        with:
+          outputs: |
+            assets/contributions.svg
+
+      - name: Save contribution chart
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update contribution chart"
+          file_pattern: assets/contributions.svg
+
+name: Update Contribution Chart
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate contribution chart
+        uses: pipipi-dev/gcchart@v1
+        with:
+          outputs: |
+            assets/contributions.svg
+
+      - name: Save contribution chart
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update contribution chart"
+          file_pattern: assets/contributions.svg
