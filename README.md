@@ -116,7 +116,11 @@ A personal portfolio website designed to showcase my programming skills, project
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kyle03-dot&bg_color=071321&color=60D9FF&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img
+    src="https://raw.githubusercontent.com/kyle03-dot/kyle03-dot/main/assets/contributions.svg"
+    width="100%"
+    alt="GitHub Contribution Calendar"
+  />
 
 </div>
 
