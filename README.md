@@ -1,6 +1,6 @@
 <div align="center">
 
-<table width="100%">
+<table width="130%">
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · kyle03-dot</sub></p>
